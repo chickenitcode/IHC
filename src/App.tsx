@@ -347,7 +347,7 @@ function App() {
               <motion.p 
                 className="text-sm font-semibold text-text/80 text-center"
               >
-                Trực thuộc Hội Sinh Viên Việt Nam Trường Đại học tự nhiên, ĐHQG-HCM
+                Trực thuộc Hội Sinh Viên Việt Nam Trường Đại học Khoa học tự nhiên, ĐHQG-HCM
               </motion.p>
             </motion.div>
             
@@ -440,7 +440,7 @@ function App() {
               >
                 <img 
                   src="/assets/images/about/tam-nhin-min.png" 
-                  alt="Tầm nhìn CLB Healing IHC - Hệ sinh thái thiền chữa lành trong môi trường đại học"
+                  alt="Tầm nhìn CLB Healing IHC - Hệ sinh thái Thiền - chữa lành trong môi trường đại học"
                   className="w-full h-80 lg:h-96 object-cover rounded-2xl shadow-lg ring-2 ring-primary/20"
                 />
               </motion.div>
@@ -478,7 +478,7 @@ function App() {
                   <h3 className="text-xl font-bold text-deep">Tầm nhìn</h3>
                 </div>
                 <p className="text-text/80 leading-relaxed">
-                  Trở thành hệ sinh thái thiền – chữa lành đầu tiên trong môi trường đại học tại Việt Nam, nơi sinh viên không chỉ học tập mà còn được chăm sóc về tinh thần, nuôi dưỡng lòng trắc ẩn và xây dựng một cộng đồng hạnh phúc, lành mạnh.
+                  Trở thành hệ sinh thái Thiền – Chữa lành đầu tiên trong môi trường đại học tại Việt Nam, nơi sinh viên không chỉ học tập mà còn được chăm sóc về tinh thần, nuôi dưỡng lòng trắc ẩn và xây dựng một cộng đồng hạnh phúc, lành mạnh.
                 </p>
               </motion.article>
             </motion.div>
@@ -550,7 +550,7 @@ function App() {
             </h3>
             <ul className="text-text/80 space-y-2 text-center">
               <li>• Sinh viên muốn giảm căng thẳng</li>
-              <li>• Bạn trẻ yêu thích Thiền/tâm lý/chữa lành/phát triển bản thân</li>
+              <li>• Bạn trẻ yêu thích Thiền, tâm lý, chữa lành, thần học và phát triển bản thân</li>
               <li>• Người tìm kiếm cộng đồng an toàn, thấu hiểu</li>
             </ul>
           </motion.div>
@@ -671,10 +671,10 @@ function App() {
               <h3 className="text-2xl font-bold text-deep mb-6 text-center">Kỹ năng</h3>
               <ul className="space-y-4">
                 {[
-                  'Quản lý cảm xúc & giảm căng thẳng (Thiền/chánh niệm/trị liệu)',
+                  'Quản lý cảm xúc & giảm căng thẳng (Thiền, chánh niệm, trị liệu)',
                   'Kỹ năng mềm (giao tiếp, teamwork, tổ chức sự kiện, đối ngoại)',
                   'Lãnh đạo & quản trị bản thân',
-                  'Sáng tạo & tự tin qua dự án cộng đồng / workshop / nghệ thuật'
+                  'Sáng tạo & tự tin qua dự án cộng đồng, workshop, nghệ thuật'
                 ].map((skill, index) => (
                   <motion.li 
                     key={index} 
@@ -707,8 +707,8 @@ function App() {
               <ul className="space-y-4">
                 {[
                   'Tham gia workshop & khóa Thiền chuyên sâu',
-                  'Kết nối anh/chị/thầy cô/chuyên gia Thiền–tâm lý–sức khỏe tinh thần',
-                  'Trải nghiệm tình nguyện/thiện nguyện',
+                  'Kết nối anh, chị, thầy, cô, chuyên gia về thiền, tâm lý, sức khỏe tinh thần',
+                  'Trải nghiệm tình nguyện, thiện nguyện',
                   'Trở thành nòng cốt, đóng góp ý tưởng',
                   'Ghi dấu bằng hoạt động khác biệt'
                 ].map((opportunity, index) => (
@@ -757,17 +757,17 @@ function App() {
               {
                 title: 'Không gian chữa lành - Sắc màu cảm xúc',
                 date: '15/02/2025',
-                location: 'Nhà văn hóa sinh viên'
+                location: 'Campus KHTN'
               },
               {
                 title: 'Workshop: Thiền Học Đường',
-                date: '22/02/2025',
+                date: '20/04/2025',
                 location: 'Campus IHC'
               },
               {
                 title: 'Xuân Tình nguyện – Đội hình Trái tim yêu thương',
-                date: '01/03/2025',
-                location: 'Vùng cao phía Bắc'
+                date: '06/01/2025',
+                location: 'Nhà Bè - TP.HCM'
               }
             ].map((event, index) => (
               <motion.div 
@@ -1509,7 +1509,7 @@ function App() {
                 href="tel:0949630549"
                 className="text-text/80 hover:text-accent transition-colors text-sm"
               >
-                0949630549
+                0788746899
               </a>
               <p className="text-xs text-text/60 mt-1">(Mai Tấn Giáp)</p>
             </motion.div>
@@ -1530,7 +1530,7 @@ function App() {
               </motion.div>
               <h4 className="font-bold text-deep mb-2">Địa chỉ</h4>
               <p className="text-text/80 text-sm">
-                227, Nguyễn Văn Cừ, phường chợ quáng
+                227, Nguyễn Văn Cừ, phường Chợ Quán
               </p>
             </motion.div>
           </motion.div>
